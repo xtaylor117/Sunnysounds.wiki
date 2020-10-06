@@ -21,7 +21,7 @@
 * Users have a private dashboard of other user's chirps
 * Users have a public profile of their own chirps
 
-### 7. Production README (04/13/2018, 0.5 days)
+### 7. Production README (0.5 days)
 
 Bonus: Wave Forms
 Bonus: Playlists
