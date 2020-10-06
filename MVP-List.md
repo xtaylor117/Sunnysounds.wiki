@@ -13,10 +13,11 @@
 * Logged in users can repost songs (different from sharing).
 * Logged in users will receive notifications (comments, reposts, direct messages, etc.).
 
-### 4. Comments & Shares (2 Days)
+### 4. Comments & Shares & Plays (2 Days)
 * Users can share songs.
 * Logged in users can comment on their own tracks as well as those of others.
 * Comments will be timestamped and displayed as the song plays.
+* Songs will display the number of times it has been played.
 * Logged in users will have a history of comments posted.
 
 ### 6. Song CRUD (1 Day)
