@@ -1,6 +1,6 @@
 Welcome to the Fullstack-Project wiki!
 
 * [MVP List](https://github.com/xtaylor117/Fullstack-Project/wiki/MVP-List)
-* [Schema](https://github.com/xtaylor117/Fullstack-Project/wiki/Sample-Schema)
+* [Schema](https://github.com/xtaylor117/Fullstack-Project/wiki/Schema)
 * [Backend Routes](https://github.com/xtaylor117/Fullstack-Project/wiki/Backend-Routes)
 * [Frontend Routes and Components](https://github.com/xtaylor117/Fullstack-Project/wiki/Frontend-Routes-and-Components)
