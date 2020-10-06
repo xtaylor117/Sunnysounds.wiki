@@ -39,3 +39,15 @@
 
 * songeable_id will reference both artists and albums
 * index on [:songable_id, :songable_type], polymorphic: true
+
+## songs commented
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| song_id     | integer   | not null, indexed, foreign key |
+| artist_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* song_id references albums
+* artist_id references artists
