@@ -1,14 +1,21 @@
 ### 1. Hosting on Heroku (04/03/2018)
 
 ### 2. User Auth (2 days)
-* Users can sign up, sign in, log out
-* Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can sign up, sign in, log out.
+* Users can use a demo login to try the site.
+* Users can't use certain features without logging in (song CRUD, comments, & likes).
 
 ### 3. User Pages (2 days)
-* Logged in users can create chirps
-* Users can view a list chirps
-* Logged in users can edit existing chirps
+* Users can view a list albums, artists, songs.
+* Logged in users can create playlists.
+* Logged in users can host stations.
+* Logged in users can like songs, playlists, artists, and stations.
+* Logged in users can edit existing playlists.
+* Logged in users can follow artists and stations.
+* Logged in users will have a listening history.
+* Logged in users will have a history of comments posted.
+* Logged in users can repost songs and playlists.
+* Logged in users will receive notifications (likes, reposts, direct messages, etc.).
 
 ### 4. Comments (2 days)
 * Logged in users can 'like' chirps
