@@ -14,7 +14,7 @@
 * Logged in users can 'like' chirps
 * The like count is displayed for each chirp
 
-### 6. Song CRUD (04/12/2018, 1 day)
+### 6. Song CRUD (1 day)
 * Users can search for other users through text to see that user's profile
 
 ### 5. Playing Songs with Progress Bar with Continuous Play (1 day)
