@@ -15,7 +15,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-### Albums
+### albums
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -27,7 +27,7 @@
 * artist_id references artists
 * index on artist_id
 
-### Songs
+### songs
 | Column Name   | Data Type | Details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
