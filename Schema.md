@@ -10,7 +10,7 @@
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-* artist_id references artists
+* artist_id references artists ( for artists followed association )
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
