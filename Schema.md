@@ -11,6 +11,7 @@
 | updated_at      | datetime  | not null                       |
 
 * artist_id references artists ( for artists followed association )
+* index on artist_id
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
