@@ -23,6 +23,7 @@
 ### 6. Song CRUD (1 Day)
 * Logged in users can successfully create, read, update, and delete songs.
 * Can only do this for the logged in user's own songs!
+* A song can be part of an album, but it doesn't have to be. A song must belong to an artist.
 
 ### 5. Playing Songs with Progress Bar with Continuous Play (2 Days)
 * When songs play, they are displayed in a footer-like object that floats at the bottom of the screen (Play Bar?).
