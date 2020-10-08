@@ -12,13 +12,20 @@
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-### `chirps`
-+ `GET /api/chirps` - returns relevant chirps (filtered by `data`/`params`)
-+ `GET /api/chirps/:id` - returns chirp
-+ `POST /api/chirps` - creates a chirp
-+ `PATCH /api/chirps/:id` - edit a chirp
-+ `DELETE /api/chirps/:id` - remove a chirp
+### `songs`
++ `GET /api/songs` - returns users songs (filtered by `data`/`params`)
++ `GET /api/songs/:id` - returns song
++ `POST /api/songs` - creates a song
++ `PATCH /api/songs/:id` - edit a song
++ `DELETE /api/songs/:id` - remove a song
 
-### `likes`
-+ `POST /api/chirps/:chirp_id/likes` - like a chirp
-+ `DELETE /api/chirps/:chirp_id/likes` - unlike a chirp
+### `albums` (Should this be nested under user?)
++ `GET /api/albums` - returns users albums (filtered by `data`/`params`)
++ `GET /api/albums/:id` - returns album
++ `POST /api/albums` - creates a album
++ `PATCH /api/albums/:id` - edit a album
++ `DELETE /api/album/:id` - remove a album
+
+### `comments`
++ `POST /api/songs/:song_id/comments` - commment on a song
++ `DELETE /api/chirps/:song_id/comments` - remove comment from a song
