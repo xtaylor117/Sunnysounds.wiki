@@ -1,3 +1,5 @@
+Sidenote- I was thinking album should be nested under users, but since a song can either be a Single or part of an Album, it doesn't necessarily need to be nested under the album route? But then I'm not sure what the route would be to get to a specific song in an album...?
+
 ## HTML
 
 + `GET /` `StaticPagesController#root`
