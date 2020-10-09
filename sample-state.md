@@ -36,13 +36,13 @@
         id: 14,
         title: "Bohemian Rhapsody",
         songableId: 11,
-        audioUrl:
+        audioUrl: ''
       },
       17: {
         id: 17,
         title: "Homage to Sennacy",
         songableId: 3,
-        audioUrl:
+        audioUrl: ''
       }
     },
   },
