@@ -29,5 +29,5 @@ Sidenote- I was thinking album should be nested under users, but since a song ca
 + `DELETE /api/album/:id` - remove a album
 
 ### `comments`
-+ `POST /api/songs/:song_id/comments` - commment on a song
++ `POST /api/songs/:song_id/comments` - comment on a song
 + `DELETE /api/songs/:song_id/comments` - remove comment from a song
