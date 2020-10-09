@@ -30,4 +30,4 @@ Sidenote- I was thinking album should be nested under users, but since a song ca
 
 ### `comments`
 + `POST /api/songs/:song_id/comments` - commment on a song
-+ `DELETE /api/chirps/:song_id/comments` - remove comment from a song
++ `DELETE /api/songs/:song_id/comments` - remove comment from a song
